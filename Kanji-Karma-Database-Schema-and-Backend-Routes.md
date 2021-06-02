@@ -32,19 +32,22 @@
 
 ### Decks 
 `GET /api/decks/`
-* Returns all decks that a logged in user owns.
+* Returns all decks that a logged-in user owns.
 
 `GET /api/decks/:id`
-* Returns a specific deck that a logged in user owns.
+* Returns a specific deck that a logged-in user owns.
 
 `POST /api/decks/`
 * Allows a user to create a new deck on their profile.
 
+`POST /api/decks/:id`
+* Allows a logged-in user to add a Kanji Character to a specific deck on their profile. Whether that is their "main" general deck or a specifically chosen side deck on their profile.
+
 `PUT /api/decks/:id`
-* Allows a logged in user to edit their deck.
+* Allows a logged-in user to edit their deck.
 
 `DELETE /api/decks/:id`
-* Allows a logged in user to delete a deck from their profile.
+* Allows a logged-in user to delete a deck from their profile.
 
 ***
 
@@ -58,8 +61,5 @@
 `GET /api/character/:id`
 * Get a kanji character info box
 
-`POST /api/character/:id`
-* Allows a logged in user to add a kanji character info box to their profile OR a deck on their profile.
-
 `DELETE /api/character/:id`
-* Allows a logged in user to delete a kanji character info box from their profile or their deck. 
+* Allows a logged-in user to delete a kanji character infobox from their profile or their deck. 
