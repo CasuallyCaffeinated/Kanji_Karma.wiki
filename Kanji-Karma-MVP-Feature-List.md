@@ -26,6 +26,7 @@
 * Link to live site
 * Link to Wiki docs
 #### 7. Bonus Features
+* There is a "Discover Japanese" tab located on the Navbar that routes a user to a page where they can learn Japanese Hiragana（ひらがな), and Katakana（カタカナ), as well as basic phrases to help them get by whenever they visit Japan. 
 * If a user has a deck of kanji characters on their profile, they're able to access a quiz feature which will allow them to get tested on their knowledge of the Kanji characters they have saved.  
 
  
