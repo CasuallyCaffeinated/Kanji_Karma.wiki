@@ -49,7 +49,7 @@
 ***
 
 ### Search Kanji Characters
-`GET /api/search/{queryTerm}`
+`GET /api/search/:queryKanji`
 * Returns a modal with the single kanji character that a user searched for that is found in the database.
 
 ***
