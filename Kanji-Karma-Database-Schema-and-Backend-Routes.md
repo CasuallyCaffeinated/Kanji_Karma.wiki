@@ -2,7 +2,7 @@
 
 ### Link to the schema: [Kanji Karma Schema](https://dbdiagram.io/d/60b6fbbab29a09603d1792a9)
 
-![Database Schema](https://media.discordapp.net/attachments/834889363074711592/849667024132243496/Screen_Shot_2021-06-02_at_10.13.00_AM.png?width=664&height=468)
+![Database Schema](https://media.discordapp.net/attachments/834889363074711592/849502101604139048/DatabaseSchema.PNG?width=1000&height=600)
 
 ## Backend API Routes
 
