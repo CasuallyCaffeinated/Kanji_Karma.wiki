@@ -49,12 +49,20 @@
 `DELETE /api/decks/:id`
 * Allows a logged-in user to delete a deck from their profile.
 
+`DELETE /api/decks/:id/remove-char`
+* Allows a logged-in user to delete a character in a deck of theirs.
+
+`DELETE /api/decks/:id/remove-all`
+* Allows a logged-in user to delete all of the cards that belong to a deck, without deleting the deck itself.
+
 ***
 
 ### Search Kanji Characters
-`GET /api/search/:queryKanji`
+`GET /api/search/:query`
 * Returns a modal with the single kanji character that a user searched for that is found in the database.
 
+`GET /api/search/:query/words`
+* Returns a list of all of the Kanji characters whose meanings' match the search term in the query that are found in the database
 ***
 
 ### Kanji Character 
